@@ -25,6 +25,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0895-maximum-frequency-stack](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0904-fruit-into-baskets) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0992-subarrays-with-k-different-integers](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
@@ -141,6 +142,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0881-boats-to-save-people](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0912-sort-an-array) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0934-shortest-bridge](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0934-shortest-bridge) |
 | [0992-subarrays-with-k-different-integers](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0994-rotting-oranges) |
@@ -386,6 +388,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0886-possible-bipartition](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0886-possible-bipartition) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0934-shortest-bridge](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0934-shortest-bridge) |
 | [0965-univalued-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0968-binary-tree-cameras) |
@@ -619,6 +622,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0886-possible-bipartition](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0886-possible-bipartition) |
 | [0919-complete-binary-tree-inserter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0919-complete-binary-tree-inserter) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0934-shortest-bridge](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0934-shortest-bridge) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0965-univalued-binary-tree) |
@@ -923,6 +927,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0785-is-graph-bipartite](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0827-making-a-large-island) |
 | [0886-possible-bipartition](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0886-possible-bipartition) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1267-count-servers-that-communicate](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -954,6 +959,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0802-find-eventual-safe-states](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0886-possible-bipartition) |
+| [0924-minimize-malware-spread](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [1192-critical-connections-in-a-network](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
