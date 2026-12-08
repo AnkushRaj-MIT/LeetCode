@@ -197,6 +197,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -566,6 +567,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2348-number-of-zero-filled-subarrays](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3871-count-commas-in-range-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -891,6 +893,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1250-check-if-it-is-a-good-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
+| [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Iterator
@@ -1179,4 +1182,8 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0654-maximum-binary-tree) |
+## Primality Test
+|  |
+| ------- |
+| [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
 <!---LeetCode Topics End-->
