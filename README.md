@@ -851,6 +851,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [0040-combination-sum-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0052-n-queens-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0052-n-queens-ii) |
+| [0077-combinations](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0077-combinations) |
 | [0797-all-paths-from-source-to-target](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Bit Manipulation
