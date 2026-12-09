@@ -42,6 +42,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2641-cousins-in-binary-tree-ii) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -90,6 +91,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1927-sum-game](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1927-sum-game) |
 | [2063-vowels-of-all-substrings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2296-design-a-text-editor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2296-design-a-text-editor) |
+| [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -184,6 +186,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2392-build-a-matrix-with-conditions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2392-build-a-matrix-with-conditions) |
@@ -1186,4 +1189,8 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 |  |
 | ------- |
 | [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
