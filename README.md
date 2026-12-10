@@ -62,6 +62,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0003-longest-substring-without-repeating-characters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
@@ -673,6 +674,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -857,6 +859,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0052-n-queens-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0077-combinations) |
@@ -1162,6 +1165,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0856-score-of-parentheses) |
