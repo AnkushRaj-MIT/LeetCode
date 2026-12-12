@@ -19,6 +19,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0535-encode-and-decode-tinyurl](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0535-encode-and-decode-tinyurl) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0648-replace-words](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0648-replace-words) |
+| [0676-implement-magic-dictionary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0676-implement-magic-dictionary) |
 | [0690-employee-importance](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0690-employee-importance) |
 | [0745-prefix-and-suffix-search](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0745-prefix-and-suffix-search) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -75,6 +76,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0449-serialize-and-deserialize-bst](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0535-encode-and-decode-tinyurl](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0535-encode-and-decode-tinyurl) |
 | [0648-replace-words](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0648-replace-words) |
+| [0676-implement-magic-dictionary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0676-implement-magic-dictionary) |
 | [0678-valid-parenthesis-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0745-prefix-and-suffix-search](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0745-prefix-and-suffix-search) |
 | [0856-score-of-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0856-score-of-parentheses) |
@@ -387,6 +389,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0547-number-of-provinces](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0655-print-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0655-print-binary-tree) |
+| [0676-implement-magic-dictionary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0676-implement-magic-dictionary) |
 | [0684-redundant-connection](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0685-redundant-connection-ii) |
 | [0687-longest-univalue-path](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0687-longest-univalue-path) |
@@ -904,6 +907,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0380-insert-delete-getrandom-o1](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0449-serialize-and-deserialize-bst](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0535-encode-and-decode-tinyurl](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0535-encode-and-decode-tinyurl) |
+| [0676-implement-magic-dictionary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0676-implement-magic-dictionary) |
 | [0745-prefix-and-suffix-search](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0745-prefix-and-suffix-search) |
 | [0895-maximum-frequency-stack](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0895-maximum-frequency-stack) |
 | [0919-complete-binary-tree-inserter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0919-complete-binary-tree-inserter) |
@@ -942,6 +946,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0648-replace-words](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0648-replace-words) |
+| [0676-implement-magic-dictionary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0676-implement-magic-dictionary) |
 | [0745-prefix-and-suffix-search](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0745-prefix-and-suffix-search) |
 | [1268-search-suggestions-system](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1268-search-suggestions-system) |
 ## Game Theory
