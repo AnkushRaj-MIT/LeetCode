@@ -101,6 +101,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Counting
 |  |
 | ------- |
@@ -810,6 +811,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [1291-sequential-digits](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1291-sequential-digits) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -887,6 +889,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0797-all-paths-from-source-to-target](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -894,6 +897,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Bitmask
 |  |
 | ------- |
