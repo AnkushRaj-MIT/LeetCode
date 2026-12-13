@@ -98,6 +98,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2296-design-a-text-editor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2296-design-a-text-editor) |
 | [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting
@@ -885,11 +886,13 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0216-combination-sum-iii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0797-all-paths-from-source-to-target](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Bitmask
 |  |
