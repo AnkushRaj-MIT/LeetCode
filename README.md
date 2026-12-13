@@ -69,6 +69,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
+| [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0399-evaluate-division](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0399-evaluate-division) |
@@ -579,6 +580,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
+| [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
 | [0343-integer-break](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0343-integer-break) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0382-linked-list-random-node](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0382-linked-list-random-node) |
@@ -886,6 +888,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0052-n-queens-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0077-combinations) |
 | [0216-combination-sum-iii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0216-combination-sum-iii) |
+| [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
 | [0797-all-paths-from-source-to-target](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
