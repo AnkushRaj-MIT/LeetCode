@@ -597,6 +597,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3115-maximum-prime-difference](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -891,6 +892,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
 | [0797-all-paths-from-source-to-target](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Bit Manipulation
