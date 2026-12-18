@@ -11,16 +11,23 @@
  */
 class Solution {
 public:
-    string dfs(TreeNode* root){
-        if(root==NULL) return "";
-        string left=dfs(root->left);
-        string right=dfs(root->right);
-        if(left!="") left='('+left+')';
-        if(right!="") right='('+right+')';
-        if(left=="" && right!="") return to_string(root->val)+"()"+right;
-        return to_string(root->val)+left+right;
+    void preOrder(TreeNode* root, string& s){
+        if(!root) return;
+        s += to_string(root->val);
+        if (root->left || root->right) {
+            s += "(";
+            preOrder(root->left, s);
+            s += ")";
+        }
+        if (root->right ) {
+            s += "(";
+            preOrder(root->right, s);
+            s += ")";
+        }
     }
     string tree2str(TreeNode* root) {
-        return dfs(root);
+        string s="";
+        preOrder(root,s);
+        return s;
     }
 };
