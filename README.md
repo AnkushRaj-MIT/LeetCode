@@ -218,6 +218,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2673-make-costs-of-paths-equal-in-a-binary-tree) |
+| [2789-largest-element-in-an-array-after-merge-operations](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
@@ -554,6 +555,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2673-make-costs-of-paths-equal-in-a-binary-tree) |
+| [2789-largest-element-in-an-array-after-merge-operations](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
