@@ -1,7 +1,6 @@
 class Solution {
 public:
     int findKthNumber(int m, int n, int k) {
-        if(m>n) swap(m,n);
         int left=1;
         int right=m*n;
         while(left<right){
