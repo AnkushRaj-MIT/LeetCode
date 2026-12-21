@@ -214,6 +214,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2392-build-a-matrix-with-conditions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2392-build-a-matrix-with-conditions) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -938,6 +939,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -1289,4 +1291,8 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 <!---LeetCode Topics End-->
