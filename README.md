@@ -149,6 +149,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0380-insert-delete-getrandom-o1](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0399-evaluate-division](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0399-evaluate-division) |
 | [0407-trapping-rain-water-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0407-trapping-rain-water-ii) |
+| [0413-arithmetic-slices](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0413-arithmetic-slices) |
 | [0419-battleships-in-a-board](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0463-island-perimeter) |
 | [0493-reverse-pairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0493-reverse-pairs) |
@@ -741,6 +742,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0198-house-robber](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0213-house-robber-ii) |
 | [0343-integer-break](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0343-integer-break) |
+| [0413-arithmetic-slices](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0413-arithmetic-slices) |
 | [0678-valid-parenthesis-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0877-stone-game) |
@@ -829,6 +831,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0413-arithmetic-slices](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0413-arithmetic-slices) |
 | [0424-longest-repeating-character-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0658-find-k-closest-elements) |
