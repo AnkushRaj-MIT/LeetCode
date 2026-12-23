@@ -1,33 +1,16 @@
 class Solution {
 public:
     string addBinary(string a, string b) {
-        string ans="";
-        int m=a.length()-1;
-        int n=b.length()-1;
-        int carry=0;
-        while(m>=0 && n>=0){
-            int x=a[m]-'0',y=b[n]-'0';
-            int sum=x^y^carry;
-            carry=x&y | x&carry | y&carry;
-            ans+=(sum+'0');
-            m--;n--;
+        string res;
+        int i = a.size() - 1, j = b.size() - 1, carry = 0;
+        while (i >= 0 || j >= 0 || carry) {
+            int sum = carry;
+            if (i >= 0) sum += a[i--] - '0';
+            if (j >= 0) sum += b[j--] - '0';
+            res.push_back((sum % 2) + '0');
+            carry = sum / 2;
         }
-        while(m>=0){
-            int x=a[m]-'0';
-            int sum=x^carry;
-            carry=x&carry;
-            ans+=(sum+'0');
-            m--;
-        }
-        while(n>=0){
-            int y=b[n]-'0';
-            int sum=y^carry;
-            carry=y&carry;
-            ans+=(sum+'0');
-            n--;
-        }
-        if(carry!=0) ans+=(carry+'0');
-        reverse(ans.begin(),ans.end());
-        return ans;
+        reverse(res.begin(), res.end());
+        return res;
     }
 };
