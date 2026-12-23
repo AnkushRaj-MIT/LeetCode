@@ -46,6 +46,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -105,6 +106,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1881-maximum-value-after-insertion](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1881-maximum-value-after-insertion) |
 | [1927-sum-game](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1927-sum-game) |
 | [2063-vowels-of-all-substrings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2063-vowels-of-all-substrings) |
+| [2262-total-appeal-of-a-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2296-design-a-text-editor](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2296-design-a-text-editor) |
 | [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -763,6 +765,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2050-parallel-courses-iii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2050-parallel-courses-iii) |
 | [2063-vowels-of-all-substrings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2262-total-appeal-of-a-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2673-make-costs-of-paths-equal-in-a-binary-tree) |
 ## Binary Search
 |  |
