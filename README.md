@@ -72,6 +72,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
@@ -277,6 +278,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -616,6 +618,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [0002-add-two-numbers](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
@@ -958,6 +961,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
