@@ -622,6 +622,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0150-evaluate-reverse-polish-notation](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0343-integer-break) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0382-linked-list-random-node](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0382-linked-list-random-node) |
@@ -1319,5 +1320,6 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0319-bulb-switcher) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 <!---LeetCode Topics End-->
