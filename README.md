@@ -9,6 +9,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0001-two-sum](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0127-word-ladder](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0133-clone-graph) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
@@ -74,6 +75,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
+| [0127-word-ladder](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0127-word-ladder) |
 | [0208-implement-trie-prefix-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
@@ -681,6 +683,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0200-number-of-islands) |
@@ -1331,4 +1334,8 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [0319-bulb-switcher](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0319-bulb-switcher) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
