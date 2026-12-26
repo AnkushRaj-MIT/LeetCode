@@ -164,6 +164,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0419-battleships-in-a-board](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0463-island-perimeter) |
 | [0493-reverse-pairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0493-reverse-pairs) |
+| [0542-01-matrix](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0542-01-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0648-replace-words](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0648-replace-words) |
 | [0654-maximum-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0654-maximum-binary-tree) |
@@ -267,6 +268,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0407-trapping-rain-water-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0419-battleships-in-a-board](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0778-swim-in-rising-water) |
@@ -700,6 +702,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0449-serialize-and-deserialize-bst](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0542-01-matrix](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0655-print-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0655-print-binary-tree) |
@@ -769,6 +772,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0213-house-robber-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0213-house-robber-ii) |
 | [0343-integer-break](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0343-integer-break) |
 | [0413-arithmetic-slices](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0413-arithmetic-slices) |
+| [0542-01-matrix](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
