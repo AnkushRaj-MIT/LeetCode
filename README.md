@@ -230,6 +230,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2258-escape-the-spreading-fire](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2258-escape-the-spreading-fire) |
 | [2295-replace-elements-in-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -285,6 +286,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1905-count-sub-islands](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1905-count-sub-islands) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
+| [2258-escape-the-spreading-fire](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2258-escape-the-spreading-fire) |
 | [2392-build-a-matrix-with-conditions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2392-build-a-matrix-with-conditions) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Simulation
@@ -752,6 +754,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1971-find-if-path-exists-in-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2258-escape-the-spreading-fire](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2258-escape-the-spreading-fire) |
 | [2360-longest-cycle-in-a-graph](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2360-longest-cycle-in-a-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -812,6 +815,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2258-escape-the-spreading-fire](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2258-escape-the-spreading-fire) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Divide and Conquer
