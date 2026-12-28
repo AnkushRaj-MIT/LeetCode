@@ -1,27 +1,24 @@
 class Solution {
 public:
-    int n;
-    int solve(int idx,int last,vector<vector<int>>& grid,vector<vector<int>>& dp){
-        if(idx==0){
-            int mini=INT_MAX;
-            for(int task=0;task<n;task++){
-                if(task!=last) mini=min(mini,grid[0][task]);
-            }
-            return mini;
-        }
-        if(dp[idx][last]!=-1) return dp[idx][last];
-        int mini=INT_MAX;
-        for(int task=0;task<n;task++){
-            if(task!=last){
-                int point=grid[idx][task]+solve(idx-1,task,grid,dp);
-                mini=min(mini,point);
-            }
-        }
-        return dp[idx][last]=mini;
-    }
     int minFallingPathSum(vector<vector<int>>& grid) {
-        n=grid.size();
-        vector<vector<int>> dp(n,vector<int>(n+1,-1));
-        return solve(n-1,n,grid,dp);
+        int n=grid.size();
+        vector<vector<int>> dp(n,vector<int>(n+1,INT_MAX));
+        for(int last=0;last<=n;last++){
+            for(int task=0;task<n;task++){
+                if(task!=last) dp[0][last]=min(dp[0][last],grid[0][task]);
+            }
+        }
+        for(int idx=1;idx<n;idx++){
+            for(int last=0;last<=n;last++){
+                dp[idx][last]=INT_MAX;
+                for(int task=0;task<n;task++){
+                    if(task!=last){
+                        int point=grid[idx][task]+dp[idx-1][task];
+                        dp[idx][last]=min(dp[idx][last],point);
+                    }
+                }
+            }
+        }
+        return dp[n-1][n];
     }
 };
