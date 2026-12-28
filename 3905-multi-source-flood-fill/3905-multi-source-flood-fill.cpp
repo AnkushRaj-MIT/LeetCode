@@ -2,35 +2,34 @@ class Solution {
 public:
     vector<vector<int>> colorGrid(int n, int m, vector<vector<int>>& sources) {
         vector<vector<int>> ans(n, vector<int>(m, 0));
-        queue<pair<pair<int, int>, int>> q;
-        for (auto& source : sources) {
-            int i = source[0], j = source[1], val = source[2];
-            ans[i][j] = val;
-            q.push({{i, j}, val});
+        vector<vector<int>> dist(n, vector<int>(m, -1));
+        queue<pair<int,int>> q;
+        // Initialize sources
+        for (auto &s : sources) {
+            int i = s[0], j = s[1], c = s[2];
+            dist[i][j] = 0;
+            ans[i][j] = c;
+            q.push({i, j});
         }
         int dx[] = {1, -1, 0, 0};
         int dy[] = {0, 0, 1, -1};
         while (!q.empty()) {
-            int sz = q.size();
-            unordered_map<int, int> nextColors;
-            while (sz--) {
-                auto [pos, val] = q.front();
-                q.pop();
-                int i = pos.first, j = pos.second;
-                for (int k = 0; k < 4; k++) {
-                    int x = i + dx[k], y = j + dy[k];
-                    if (x < 0 || y < 0 || x >= n || y >= m) continue;
-                    if (ans[x][y] != 0) continue;
-                    int cell = x * m + y;
-                    nextColors[cell] = max(nextColors[cell], val);
+            auto [i, j] = q.front();
+            q.pop();
+            for (int k = 0; k < 4; k++) {
+                int x = i + dx[k];
+                int y = j + dy[k];
+                if (x < 0 || x >= n || y < 0 || y >= m) continue;
+                // First visit: enqueue only once
+                if (dist[x][y] == -1) {
+                    dist[x][y] = dist[i][j] + 1;
+                    ans[x][y] = ans[i][j];
+                    q.push({x, y});
                 }
-            }
-            // Assign only after every spread in this time step is considered.
-            for (auto [cell, val] : nextColors) {
-                int x = cell / m;
-                int y = cell % m;
-                ans[x][y] = val;
-                q.push({{x, y}, val});
+                // Same shortest distance: keep maximum color
+                else if (dist[x][y] == dist[i][j] + 1) {
+                    ans[x][y] = max(ans[x][y], ans[i][j]);
+                }
             }
         }
         return ans;
