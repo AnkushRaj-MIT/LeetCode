@@ -1,26 +1,45 @@
 class Solution {
 public:
     int minFallingPathSum(vector<vector<int>>& grid) {
-        int n=grid.size();
-        vector<int> prev (n+1,INT_MAX);
-        for(int last=0;last<=n;last++){
-            for(int task=0;task<n;task++){
-                if(task!=last) prev[last]=min(prev[last],grid[0][task]);
+        int n = grid.size();
+        int firstMin = INT_MAX;
+        int secondMin = INT_MAX;
+        int firstIndex = -1;
+        for(int j = 0; j < n; j++){
+            if(grid[0][j] < firstMin){
+                secondMin = firstMin;
+                firstMin = grid[0][j];
+                firstIndex = j;
+            }
+            else if(grid[0][j] < secondMin){
+                secondMin = grid[0][j];
             }
         }
-        for(int idx=1;idx<n;idx++){
-            vector<int> temp(n+1,INT_MAX);
-            for(int last=0;last<=n;last++){
-                temp[last]=INT_MAX;
-                for(int task=0;task<n;task++){
-                    if(task!=last){
-                        int point=grid[idx][task]+prev[task];
-                        temp[last]=min(temp[last],point);
-                    }
+        for(int i = 1; i < n; i++){
+            int newFirst = INT_MAX;
+            int newSecond = INT_MAX;
+            int newFirstIndex = -1;
+            for(int j = 0; j < n; j++){
+                int val = grid[i][j];
+                if(j == firstIndex){
+                    val += secondMin;
+                }
+                else{
+                    val += firstMin;
+                }
+                if(val < newFirst){
+                    newSecond = newFirst;
+                    newFirst = val;
+                    newFirstIndex = j;
+                }
+                else if(val < newSecond){
+                    newSecond = val;
                 }
             }
-            prev=temp;
+            firstMin = newFirst;
+            secondMin = newSecond;
+            firstIndex = newFirstIndex;
         }
-        return prev[n];
+        return firstMin;
     }
 };
