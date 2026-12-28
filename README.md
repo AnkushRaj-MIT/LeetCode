@@ -264,6 +264,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3903-smallest-stable-index-i) |
+| [3905-multi-source-flood-fill](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3905-multi-source-flood-fill) |
 ## Matrix
 |  |
 | ------- |
@@ -294,6 +295,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2392-build-a-matrix-with-conditions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2392-build-a-matrix-with-conditions) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [3905-multi-source-flood-fill](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3905-multi-source-flood-fill) |
 ## Simulation
 |  |
 | ------- |
@@ -774,6 +776,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [2641-cousins-in-binary-tree-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2641-cousins-in-binary-tree-ii) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
+| [3905-multi-source-flood-fill](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/3905-multi-source-flood-fill) |
 ## Dynamic Programming
 |  |
 | ------- |
