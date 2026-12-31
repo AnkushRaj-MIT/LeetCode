@@ -647,6 +647,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | ------- |
 | [0002-add-two-numbers](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0224-basic-calculator) |
@@ -788,6 +789,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0022-generate-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0062-unique-paths) |
 | [0085-maximal-rectangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -992,6 +994,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0062-unique-paths) |
 | [2063-vowels-of-all-substrings](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Backtracking
