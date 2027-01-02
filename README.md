@@ -151,6 +151,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0084-largest-rectangle-in-histogram](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0120-triangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0130-surrounded-regions](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0130-surrounded-regions) |
@@ -800,6 +801,7 @@ My LeetCode journey: solutions, algorithms, and data structures in C++.
 | [0063-unique-paths-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0085-maximal-rectangle) |
+| [0120-triangle](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/AnkushRaj-MIT/LeetCode/tree/master/0198-house-robber) |
